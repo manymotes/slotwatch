@@ -87,7 +87,7 @@ If you're in a major metro, start with your city page: [Los Angeles](/los-angele
 ## Frequently asked questions
 
 **Can anyone explain how Tesla service center scheduling actually works?**
-There's no visible waitlist and no queue number. Each service center runs its own calendar, and the date you're first offered is just that center's earliest open slot at the moment you looked — it shifts constantly as other owners book, cancel, and reschedule. The reschedule screen inside your existing appointment (tactic #1 above) is a live view into that same calendar, and it also lets you check other centers' calendars from the same screen, which is the single most useful thing to understand about how this system works.
+There's no visible waitlist and no queue number. Each service center runs its own calendar, and the date you're first offered is just that center's earliest open slot at the moment you looked — it shifts constantly as other owners book, cancel, and reschedule. The reschedule screen inside your existing appointment (tactic #1 above) is a live view into that same center's calendar. Other centers keep their own separate calendars, so comparing them means checking each one on its own, which is the single most useful thing to understand about how this system works.
 
 **Is a 2-month wait for Tesla service normal everywhere?**
 No. Waits vary a lot by metro and by season — see our [Tesla service wait times guide](/guides/tesla-service-wait-times/) for the honest range. A specialized repair at a busy urban center can stretch toward two months, while the same job in a quieter market, or at a second center just 20–30 minutes away, is often bookable in a week or two. If your center is showing two months out, checking a nearby second center (tactic #2) is usually the fastest fix.
@@ -102,7 +102,7 @@ Widen the pool of centers you're checking (tactic #2) — a two-month wait at yo
 There isn't a public cancellation list you can sign yourself up for with a queue position. The practical equivalent is to keep your existing appointment, check the reschedule screen often across every nearby center (tactics #1 and #2), and message the center once if your issue is urgent. If you'd rather not check manually, [SlotWatch](/start/) watches up to 3 centers for you and emails you when an earlier slot appears, with no Tesla login required.
 
 **Why does the Tesla app only show dates later than mine?**
-Because the reschedule screen only lists slots that are open right now. If every sooner slot at that center is already booked, the app will show only later dates, or nothing earlier than your current one. That usually isn't permanent: a cancellation can free a sooner slot at any time, and a different center's calendar may already have one. Switch the location on the same screen and compare before assuming nothing is available.
+Because the reschedule screen only lists slots that are open right now. If every sooner slot at that center is already booked, the app will show only later dates, or nothing earlier than your current one. That usually isn't permanent: a cancellation can free a sooner slot at any time, and a different center's calendar may already have one. Check nearby centers' calendars separately (or have SlotWatch watch up to 3 for you) before assuming nothing is available.
 
 **Can I get an earlier Tesla service appointment if my car is still drivable?**
 Yes, but drivable cars are generally offered sooner slots only when they open up, with no special queue. If the issue is safety-related, say so explicitly in the request description. Otherwise the levers are the same: check more centers, check more often, and consider Mobile Service if the job qualifies.
@@ -135,8 +135,8 @@ Ready to stop refreshing the app and let the watching run in the background? [St
   },
   {
     slug: "tesla-service-wait-times",
-    title: "Tesla Service Wait Times by City (2026): How Long Is It?",
-    description: "Tesla service waits run from days to a couple of months depending on your city. See what drives them, check your metro, and learn how to get seen sooner.",
+    title: "How Long Is the Wait for Tesla Service? Wait Times by City (2026)",
+    description: "Tesla service waits range from a few days to about two months depending on your city. See why, find your metro, and how to get an earlier slot at a nearby center.",
     datePublished: "2026-07-25",
     md: `# Tesla Service Wait Times in 2026
 
@@ -255,6 +255,9 @@ Tesla doesn't publish wait times, so the only real number is the first available
 **Will my wait get shorter if I just keep my appointment and wait?**
 Your booked date normally stays put unless the center moves it, so the only way to get in sooner is to move to an earlier slot when one opens. Those openings come from cancellations and reschedules; see [how earlier slots open](/guides/tesla-service-cancellation-slots/) for the mechanics.
 
+**Does the wait depend on what kind of service I need?**
+Yes. The first available date in the Tesla app is specific to the service type you pick, so a tire rotation, a diagnostic visit and a collision repair can each show a different date at the same center. Routine work is usually the quickest to schedule; anything needing a specific part or bay can run longer. If your first date looks far out, start the request again with the most accurate service type and compare, and check whether the job qualifies for [Mobile Service, which runs on its own calendar](/guides/tesla-mobile-service-vs-service-center/). Whatever date you end up holding, [SlotWatch](/start/) can watch up to 3 centers and email you if an earlier slot opens (free, no card; if it works, pay what it was worth).
+
 ---
 
 Tired of refreshing the app? Let SlotWatch keep an eye on your service centers and email you when an earlier slot opens. [Start watching — free](/start/).`,
@@ -297,6 +300,17 @@ There are three realistic approaches.
 
 For a broader walkthrough of tactics, including how to think about which centers to watch, read our companion guide: [how to get an earlier Tesla service appointment](/guides/how-to-get-an-earlier-tesla-service-appointment/).
 
+## What to do the moment an earlier slot opens
+
+Openings go quickly, so decide the rules before you see one:
+
+1. **Reschedule directly; don't cancel first.** Moving into the new slot with the Reschedule button keeps your current booking as a safety net until the new one is confirmed. Cancelling first can leave you with nothing if someone else grabs the slot while you hesitate. Details are in our [reschedule guide](/guides/how-to-reschedule-a-tesla-service-appointment/).
+2. **Know your minimum in advance.** Decide how many days earlier is worth the change (for many people it's a week or more) so you can act in seconds instead of deliberating.
+3. **Check the drive and the drop-off.** A slot at a farther center only helps if you can get there. If the timing is awkward, see whether [early drop-off](/guides/can-i-drop-off-my-tesla-early-for-service/) is supported there.
+4. **Confirm in the app.** After you reschedule, check that the appointment screen shows the new date, time and center, and that your service notes carried over.
+
+If the slot is gone by the time you open the app, that's normal: someone else was faster. Cancellations at busy centers keep recurring, so the next one is usually a matter of watching rather than luck. [SlotWatch](/start/) emails you the center and exact date and time of each earlier opening at up to 3 centers, free with no card and no Tesla login.
+
 ## FAQ
 
 **Does Tesla release cancellation slots at a specific time of day?**
@@ -328,8 +342,8 @@ Earlier slots really do open up, but they don't wait around and Tesla won't tell
   },
   {
     slug: "how-to-reschedule-a-tesla-service-appointment",
-    title: "How to Reschedule a Tesla Service Appointment (App Steps + Fixes)",
-    description: "Tesla app → Service → your appointment → Reschedule: 5 quick steps. Reschedule greyed out or no earlier date? Here's the ~24-hour cutoff, why it happens, and how to get a sooner slot.",
+    title: "How to Reschedule a Tesla Service Appointment (Earlier Date, Missing Button)",
+    description: "Tesla app → Service → Reschedule → pick a slot. No earlier date showing, button greyed out, or inside 24 hours? Why it happens, what to do, and how to get emailed when an earlier slot opens.",
     datePublished: "2026-07-25",
     md: `# How to Reschedule a Tesla Service Appointment
 
@@ -453,6 +467,9 @@ No. Book the earlier slot first, and the app moves your appointment when you res
 **Will I be told if an earlier Tesla service appointment opens up after I reschedule?**
 Don't count on it. Rescheduling only moves you into a slot that's open at that moment; nothing in the reschedule screen promises to tell you when a sooner one frees up later. Our guide on [whether Tesla notifies you when an earlier appointment opens](/guides/tesla-earlier-appointment-notification-vs-slotwatch/) covers where that falls short. [SlotWatch](/start/) fills the gap by emailing you when an earlier opening appears at up to 3 centers you choose, with no Tesla login, while you keep your current booking. It's free with no card, every alert in full, and if it works you can chip in what it was worth. In a big metro, your city page lists the real centers worth comparing, such as [Los Angeles](/los-angeles-tesla-service/), [Houston](/houston-tesla-service/) or [Phoenix](/phoenix-tesla-service/).
 
+**Can I move my Tesla service appointment to an earlier time on the same day?**
+Only if the app lists an earlier time that day. The reschedule screen shows open slots, not a request form, so if the morning times are taken there's nothing to select. Inside the roughly 24-hour cutoff the option is usually locked anyway, so for a same-day change your realistic route is to message the service center from your service request and ask whether an earlier bay time is workable; they can only offer what's actually open. If you're still days out, checking back at different times of day can catch a cancellation. [SlotWatch](/start/) emails you when an earlier date opens at up to 3 centers, with no Tesla login, though it's built to catch earlier days rather than shuffle times within a visit.
+
 **Can I reschedule after I've already dropped my car off?**
 Generally not through the app. Once the car is checked in, the visit is tied to the work on the service request, so talk to the center through the app message thread instead. See [can I drop off my Tesla early for service?](/guides/can-i-drop-off-my-tesla-early-for-service/) for what happens after drop-off.
 
@@ -466,10 +483,10 @@ Rescheduling is easy. The hard part is catching an earlier slot before it's gone
   },
   {
     slug: "tesla-mobile-service-vs-service-center",
-    title: "Tesla Mobile Service vs. Service Center: Which Is Faster?",
-    description: "Tesla Mobile Service or an in-center appointment — which gets your car seen sooner? How Tesla decides, what each covers, and how to catch an earlier slot either way.",
+    title: "How to Request Tesla Mobile Service (and Is It Faster Than a Service Center?)",
+    description: "How to get Tesla Mobile Service in the app, which jobs qualify, and whether it beats a service center appointment. Plus how to catch an earlier slot either way.",
     datePublished: "2026-07-26",
-    md: `# Tesla Mobile Service vs. Service Center: Which Is Faster?
+    md: `# How to Request Tesla Mobile Service (and Is It Faster Than a Service Center?)
 
 When you book Tesla service in the app, you sometimes get a choice: a technician comes to you (Mobile Service), or you drive in to a service center. Other times the app only offers one option and doesn't explain why. If you're trying to get seen as soon as possible, it's worth understanding how the two differ and which one is likely to get you an earlier appointment.
 
@@ -490,6 +507,18 @@ Anything that needs a lift, alignment rack, paint booth, or specialized diagnost
 - Alignments and suspension work
 - Drivetrain, battery pack, or major powertrain repairs
 - Multi-day diagnostics or repairs that need the car on-site
+
+## How to get (request) Tesla Mobile Service
+
+The question owners search most is some version of *how do I request Tesla Mobile Service?* The process runs through the Tesla app, and the app, not you, decides whether a mobile visit is offered:
+
+1. **Open the Tesla app and tap Service**, then choose to schedule service for the vehicle that needs work.
+2. **Pick the closest service type and describe the issue.** Choose the category that matches your job (tires, wipers, battery, a specific warning or noise) and add a short, specific description. Vague descriptions tend to route to an in-center diagnostic.
+3. **Confirm your location.** Mobile Service is only offered where a technician covers your address, so check that the location is correct. Coverage varies by area.
+4. **Look for a "Mobile Service" option when dates appear.** If your job qualifies, the app shows mobile times (often labeled as a visit at your location) alongside or instead of service center times. If you only see center dates, the job likely needs center equipment, or Tesla wants to confirm the diagnosis first.
+5. **Pick a time and confirm.** Make sure the car is accessible and, if the app asks, that it's parked where the technician can reach it.
+
+Menu names and eligibility rules change as Tesla updates the app, so treat these steps as the general flow rather than a guarantee. If the option never appears, you can contact Tesla service through the app to ask whether your issue can be done as a mobile visit. If it can't, the fastest route is the center calendar: [watch up to 3 centers with SlotWatch](/start/) and get emailed when an earlier slot opens.
 
 ## So which one is faster?
 
@@ -520,6 +549,9 @@ A few things help regardless of which service type you're booked into:
 For the fuller strategy on getting an earlier date once you know which queue you're in, see our guide: [how to get an earlier Tesla service appointment](/guides/how-to-get-an-earlier-tesla-service-appointment/).
 
 ## FAQ
+
+**How do I get Tesla Mobile Service?**
+Schedule service in the Tesla app, describe the issue specifically, and confirm your location. If the job qualifies and a technician covers your address, mobile times appear as an option. See "How to get (request) Tesla Mobile Service" above for the steps.
 
 **Can I request Mobile Service instead of a center visit?**
 Not directly. The Tesla app determines eligibility based on the issue you describe and your vehicle's diagnostics. If your job qualifies, mobile is usually offered as an option when you book.
@@ -637,7 +669,7 @@ Whichever alert you use, an "earlier slot opened" message is only the starting g
 - **Openings are shared and short-lived.** A cancellation frees a slot for everyone looking at that center's calendar at once, including owners checking the reschedule screen by hand. The faster you act on the alert, the better your odds. See [how often cancellation slots open](/guides/tesla-service-cancellation-slots/) for why they show up at unpredictable times.
 - **The booking still happens in the Tesla app.** Neither Tesla's standby nor a third-party alert can book for you if you want to choose the date and center yourself. You open your existing appointment, tap **Reschedule**, and confirm the earlier slot. Check that the new date actually works for you first, because moving to a different center or date also changes drop-off logistics (see [can I drop off my Tesla early for service?](/guides/can-i-drop-off-my-tesla-early-for-service/)).
 
-A useful rule of thumb: a one- or two-day gain is rarely worth the disruption, while a week or more usually is. SlotWatch flags openings at least 3 days earlier than your current appointment for exactly that reason, and shows 1–2 day gains in full for free.
+A useful rule of thumb: a one- or two-day gain is rarely worth the disruption, while a week or more usually is. SlotWatch emails you every opening earlier than your current appointment, in full, with the center and the exact date and time, so you can judge each gain yourself instead of having it filtered for you.
 
 ## A practical way to use both
 
@@ -700,14 +732,26 @@ It depends on the gain and the distance. A week or more sooner at a center 30–
 **Will I get a push notification, text or email when an earlier Tesla appointment opens?**
 With Tesla's built-in standby, any alert comes through Tesla's own channels, and the details can vary by region and app version, so check what your app shows for your appointment. SlotWatch's alerts are **email only** (no SMS), and each one includes the center and the exact date and time, so you can decide in seconds whether to jump into the Tesla app and reschedule. It's free, no card, no Tesla login. If it works, pay what it was worth. [Start watching](/start/).
 
+**Can I just drop my car off early instead of waiting for an earlier appointment?**
+Dropping off early is a convenience, not a queue-jump: at most centers the car still waits for its scheduled turn, so your service date doesn't change. Only an earlier appointment slot moves the date. See [can I drop off my Tesla early for service?](/guides/can-i-drop-off-my-tesla-early-for-service/) for how it works and what to check first.
+
+**How often do earlier Tesla appointments actually open up?**
+They come from other customers' cancellations and reschedules, so there's no fixed schedule, and a freed slot can be taken within minutes. That's why checking the app now and then often misses them, and why watching several centers raises your odds. Our guide on [Tesla service cancellation slots](/guides/tesla-service-cancellation-slots/) explains the pattern in more detail.
+
+**Does Tesla notify you when service appointments become available if the app shows none?**
+Tesla's standby is tied to an appointment you've already booked, so it doesn't help if you haven't booked yet and the app shows no times. In that case, book the earliest slot you can see at any nearby center, even if it's far out, so you hold a place in line. Then add notifications on top: Tesla's standby where offered, and a [SlotWatch watch](/start/) of up to 3 centers, which emails you every earlier opening in full. Our guide on [getting an earlier Tesla service appointment](/guides/how-to-get-an-earlier-tesla-service-appointment/) covers the steps.
+
+**Is Tesla's standby the same thing as a waitlist for a specific date?**
+No. As Tesla describes it, standby asks to be offered something earlier than your current slot at your booked center; you can't pick a target date, add a second center, or queue for a different location. If you want to be told about any earlier opening across several centers, that's the job SlotWatch does.
+
 ---
 
 Related: [how to get an earlier Tesla service appointment](/guides/how-to-get-an-earlier-tesla-service-appointment/) and [Tesla service wait times](/guides/tesla-service-wait-times/).`,
   },
   {
     slug: "can-i-drop-off-my-tesla-early-for-service",
-    title: "Drop Off Your Tesla Early for Service? Yes — Rules & the Catch",
-    description: "Yes, most Tesla service centers accept early or after-hours drop-off. Check the app, use the marked stalls, mark it dropped off. But it won't get you seen sooner — here's what will.",
+    title: "Can I Drop Off My Tesla Early for Service? Yes, Here's How",
+    description: "Yes — most Tesla service centers let you drop off early or after hours. Do these 4 steps in the app, plus the catch: early drop-off won't get your car seen sooner. Here's what will.",
     datePublished: "2026-08-20",
     md: `# Can I Drop Off My Tesla Early for a Service Appointment?
 
@@ -752,6 +796,25 @@ Generally, no — and this is the part that trips people up. Early drop-off is a
 
 If what you're actually after is getting your car looked at sooner than your current appointment date, early drop-off doesn't solve that. What solves it is landing an earlier *appointment slot* in the first place, which only happens when another customer cancels or reschedules and frees up a sooner date. That's a different problem, covered in our guide on [how to get an earlier Tesla service appointment](/guides/how-to-get-an-earlier-tesla-service-appointment/).
 
+## What if my service center doesn't offer early drop-off?
+
+Some centers don't publish early or after-hours instructions at all. If your appointment details in the Tesla app don't mention drop-off, you have a few honest options:
+
+- **Message or call the center** and ask two things: whether they accept vehicles before your window, and where the car should go if so. Don't leave a car unattended on a guess. An unmarked space may not be monitored, and the team may not know the car is theirs.
+- **Arrive at the start of your window.** If the center only handles vehicles during the appointment slot, the plan is to show up on time, not early.
+- **Ask whether a different slot suits you better.** If the real problem is the morning commute or finding a ride, a later slot or a different center may fit better than an early drop-off.
+- **Check Mobile Service.** If the job qualifies, you skip the drop-off entirely (see below).
+
+Policies differ by location and change over time, so treat what your own appointment confirmation says as the answer, not a forum post.
+
+## What to ask your service center (copy-paste message)
+
+If your appointment details don't say whether early drop-off is allowed, send one short message through the Tesla app or call the center. A specific question gets a faster, clearer answer than "can I come early?":
+
+> Hi, I have a service appointment on [date] at [time]. Can I drop the car off early, either the evening before or before opening that morning? If so, where should I park, where does the key go, and what time can I pick it up?
+
+Four answers cover everything you need: **whether** they accept early drop-offs, **where** the car goes, **what happens to the key**, and **when** pickup is possible. Screenshot the reply, since staff on the day may not have seen your message. If the answer is no, arrive at the start of your window and put your effort into a sooner date instead (next section).
+
 ## Drop off early vs. arrive early vs. get an earlier appointment
 
 These three get mixed up constantly, and only one of them changes when your car is actually worked on:
@@ -788,6 +851,12 @@ Yes, at most centers. "Can I drop off early" and "can you drop off early" are re
 
 **Can I drop off my Tesla early for an appointment?**
 Yes — this is the same question as "can I drop off early for service," just worded differently. Most Tesla service centers will take the car ahead of your scheduled time, including after-hours drop-off at locations that support it. It doesn't move your appointment earlier on the calendar (see below), it just lets you leave the car before your slot instead of arriving right at it.
+
+**Can I drop my Tesla off early for service?**
+Yes, at most centers. Leaving the car before your scheduled time is usually allowed, and many centers also take after-hours drop-offs with app check-in. Confirm your center's instructions in your appointment details first. Early drop-off doesn't change your service date, though. If you want an earlier date, [SlotWatch](/start/) can watch up to 3 centers and email you when an earlier slot opens (free, no card; if it works, pay what it was worth).
+
+**Can you drop off a Tesla early at a busy city service center?**
+Usually yes, but busy centers are the ones most likely to have tight drop-off areas and set windows, so read the instructions in your appointment details before you go. Big metros also have the longest waits, which is why an earlier *slot* matters more than an earlier drop-off there. If you're in a large metro, see the real centers and nearby alternatives on the [Los Angeles](/los-angeles-tesla-service/), [Houston](/houston-tesla-service/) or [Phoenix](/phoenix-tesla-service/) pages, then [start watching up to 3 of them](/start/) — free, no card, no Tesla login; if it works, pay what it was worth.
 
 **Does dropping off my Tesla early mean it gets serviced sooner?**
 No. Centers generally work through appointments in scheduled order, not by arrival time. Dropping off early is about convenience for you, not a way to get seen ahead of your booked slot.

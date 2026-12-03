@@ -11,7 +11,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: 'SlotWatch — Tesla Service Appointment Alerts',
   description:
-    'SlotWatch monitors Tesla service centers for earlier appointment openings and emails you the moment one appears. No Tesla login required.',
+    'SlotWatch watches up to 3 Tesla service centers for an earlier appointment and emails you the moment one opens. Free — no card, no Tesla login. If it works, pay what it was worth.',
   metadataBase: new URL('https://slotwatcher.app'),
   alternates: {
     canonical: 'https://slotwatcher.app/',
